@@ -384,11 +384,11 @@
   $$("[data-naver-reviews]").forEach((a) => { a.href = S.naverReviews || S.naverPlace || "#"; });
 
   /* ---------------- 고객 후기 카드 (config.js 의 REVIEWS) ----------------
-     data-review-cards="가족사진" 처럼 쓰면 그 분야 후기만 보여줌.
+     data-review-cards="가족사진" 처럼 쓰면 그 분야 후기만 보여줌. (쉼표로 여러 분야: "증명사진,여권사진")
      보여줄 후기가 없으면 data-review-section 영역을 통째로 숨김 */
   $$("[data-review-cards]").forEach((el) => {
     const type = el.dataset.reviewCards;
-    const list = (window.REVIEWS || []).filter((r) => r && r.text && (!type || r.type === type));
+    const list = (window.REVIEWS || []).filter((r) => r && r.text && (!type || type.split(",").includes(r.type)));
     if (!list.length) {
       const sec = el.closest("[data-review-section]");
       (sec || el).remove();
