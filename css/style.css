@@ -154,7 +154,7 @@ p { margin: 0; }
 .cat-card h3 { font-size: 22px; }
 .cat-card p { color: var(--muted); font-size: 15px; }
 .cat-card .more { margin-top: auto; padding-top: 12px; font-weight: 600; font-size: 14px; color: var(--accent); }
-.cat-card.featured { grid-column: span 2; grid-row: span 2; }
+.cat-card.featured { grid-column: span 2; grid-row: span 3; }
 .cat-card.featured .thumb { aspect-ratio: auto; flex: 1; min-height: 360px; }
 .cat-card.featured .body { flex: none; }
 .cat-card.featured h3 { font-size: 30px; }
@@ -448,15 +448,14 @@ p { margin: 0; }
 }
 @media (max-width: 860px) {
   .section { padding: 76px 0; }
-  /* 태블릿: 가족사진 크게 1줄 → 웨딩·우정 2칸 → 증명·여권·프로필 3칸 */
+  /* 태블릿: 가족사진 크게 1줄 → 리마인드·노웨딩·우정 3칸 → 증명·여권·프로필·스튜디오 3칸 */
   .cat-grid { grid-template-columns: repeat(6, 1fr); gap: 14px; }
   .cat-card { grid-column: span 2; }
-  .cat-card:nth-child(2), .cat-card:nth-child(3) { grid-column: span 3; }
-  .cat-card.featured { grid-column: span 6; grid-row: auto; }
+ .cat-card.featured { grid-column: span 6; grid-row: auto; }
   .cat-card.featured .thumb { min-height: 0; flex: none; aspect-ratio: 3 / 2; }
-  .cat-card:nth-child(n+4) .body { padding: 16px 16px 18px; }
-  .cat-card:nth-child(n+4) h3 { font-size: 19px; }
-  .cat-card:nth-child(n+4) p { font-size: 14px; }
+  .cat-card:nth-child(n+5) .body { padding: 16px 16px 18px; }
+  .cat-card:nth-child(n+5) h3 { font-size: 19px; }
+  .cat-card:nth-child(n+5) p { font-size: 14px; }
   .split, .split.rev { grid-template-columns: 1fr; }
   .split.rev .split-media { order: 0; }
   .page-hero .ph-text > .wrap:not(.split) { display: block; }
@@ -489,16 +488,16 @@ p { margin: 0; }
   .hero-slider { margin-top: 0; aspect-ratio: 4 / 3; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%); mask-image: linear-gradient(to bottom, transparent 0, #000 12%); }
   .hero-dots { bottom: 12px; }
 
-  /* 휴대폰: 사진 있는 분야는 크게 한 줄씩, 증명·여권·프로필은 작은 카드 3개로 */
+  /* 휴대폰: 사진 있는 분야는 크게 한 줄씩, 증명·여권·프로필·스튜디오는 작은 카드 3개로 */
   .cat-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .cat-card, .cat-card:nth-child(2), .cat-card:nth-child(3), .cat-card.featured { grid-column: span 3; }
-  .cat-card:nth-child(n+4) { grid-column: span 1; }
+  .cat-card, .cat-card:nth-child(-n+4), .cat-card.featured { grid-column: span 3; }
+  .cat-card:nth-child(n+5) { grid-column: span 1; }
   .cat-card .thumb { aspect-ratio: 3 / 2; }
-  .cat-card:nth-child(n+4) .thumb { aspect-ratio: 1; }
-  .cat-card:nth-child(n+4) .body { padding: 12px 12px 14px; gap: 2px; }
-  .cat-card:nth-child(n+4) .en, .cat-card:nth-child(n+4) p, .cat-card:nth-child(n+4) .ph.tile b, .cat-card:nth-child(n+4) .ph.tile small { display: none; }
-  .cat-card:nth-child(n+4) h3 { font-size: 16px; }
-  .cat-card:nth-child(n+4) .more { padding-top: 4px; font-size: 13px; }
+  .cat-card:nth-child(n+5) .thumb { aspect-ratio: 1; }
+  .cat-card:nth-child(n+5) .body { padding: 12px 12px 14px; gap: 2px; }
+  .cat-card:nth-child(n+5) .en, .cat-card:nth-child(n+5) p, .cat-card:nth-child(n+5) .ph.tile b, .cat-card:nth-child(n+5) .ph.tile small { display: none; }
+  .cat-card:nth-child(n+5) h3 { font-size: 16px; }
+  .cat-card:nth-child(n+5) .more { padding-top: 4px; font-size: 13px; }
   .cat-card h3, .cat-card.featured h3 { font-size: 22px; }
 
   /* 모바일: 사진을 자르지 않고 원래 비율 그대로 크게 보여주고, 글은 사진 아래에 */
@@ -543,3 +542,9 @@ p { margin: 0; }
   .trust b { font-size: 21px; }
   .bottom-bar svg { width: 18px; height: 18px; }
 }
+
+/* 노웨딩: 상품 구성 준비 안내 */
+.notice-box { max-width: 760px; margin: 0 auto; text-align: center; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 36px 28px; }
+.notice-box h3 { font-size: 22px; margin-bottom: 10px; }
+.notice-box p { color: var(--ink-2); }
+.notice-box [data-cta-buttons] { margin-top: 22px; justify-content: center; }
