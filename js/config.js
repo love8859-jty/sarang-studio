@@ -71,7 +71,7 @@ window.STUDIO = {
 window.CATEGORIES = [
   { key: "family",   name: "가족사진",     en: "Family",   page: "family.html",   img: "images/family-big.jpg",          desc: "우리 네 식구부터 3대 대가족, 칠순·팔순 기념까지" },
   { key: "remind",   name: "리마인드웨딩", en: "Remind Wedding", page: "remind.html", img: "images/remind-couple.jpg", desc: "결혼기념일, 회갑·칠순, 다시 입는 웨딩드레스" },
-  { key: "nowedding", name: "노웨딩",     en: "No Wedding", page: "nowedding.html", img: "images/gallery/gumi-family-wedding-photo-007.jpg", desc: "예식 대신 가족과 함께하는 웨딩촬영 · 부모님 리마인드웨딩" },
+  { key: "nowedding", name: "노웨딩",     en: "No Wedding", page: "nowedding.html", img: "images/gallery/gumi-family-wedding-photo-007.jpg", desc: "예식 대신 가족과 함께하는 웨딩촬영 · 가족 기념사진" },
   { key: "friends",  name: "우정사진",     en: "Friendship", page: "friends.html", img: "images/friends-ribbon.jpg",     desc: "오랜 친구, 동창, 모임과 함께 남기는 추억" },
   { key: "id",       name: "증명·여권사진", en: "ID & Passport", page: "id-photo.html", img: "images/id-1.jpg",          desc: "증명·여권·운전면허·비자·청소년증 사진" },
   { key: "profile",  name: "프로필사진",   en: "Profile",  page: "profile.html",  img: "images/profile-1.jpg",          desc: "SNS·명함·오디션용 프로필, 부모님 장수사진" },
