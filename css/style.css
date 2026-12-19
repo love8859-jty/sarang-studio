@@ -548,3 +548,4 @@ p { margin: 0; }
 .notice-box h3 { font-size: 22px; margin-bottom: 10px; }
 .notice-box p { color: var(--ink-2); }
 .notice-box [data-cta-buttons] { margin-top: 22px; justify-content: center; }
+.data-note { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 26px; }
